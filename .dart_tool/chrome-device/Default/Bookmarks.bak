@@ -1,0 +1,866 @@
+{
+   "checksum": "8029903f72be5daa36da6ab32cb2efde",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13341755975154221",
+            "date_last_used": "0",
+            "guid": "0e25f121-4763-40bf-a6ba-acce3959b8a6",
+            "id": "10",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Giriş",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://wifi.gsb.gov.tr/login.html",
+            "visit_count": 0
+         }, {
+            "date_added": "13341756010471716",
+            "date_last_used": "0",
+            "guid": "46ef9bdc-2243-4f16-ac6d-f95d849571b1",
+            "id": "11",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Yeni sekme",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "edge://newtab/",
+            "visit_count": 0
+         }, {
+            "date_added": "13310318944744523",
+            "date_last_used": "0",
+            "guid": "cd1234a6-d777-4e9f-9cff-725dfea60d84",
+            "id": "12",
+            "name": "C Programlama",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://www.bilgigunlugum.net/prog/cprog/c_stdkut/string",
+            "visit_count": 0
+         }, {
+            "date_added": "13310997596305096",
+            "date_last_used": "0",
+            "guid": "6d40fb94-80c7-489d-b6b5-e18ff106d064",
+            "id": "13",
+            "name": "Elektrik-Elektronik-Robotik-Kodlama",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "http://elektronikderslerim.blogspot.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13315164243892064",
+            "date_last_used": "0",
+            "guid": "95c02a34-31af-4b33-982a-6ee8dcf0f025",
+            "id": "14",
+            "name": "Java Dosya Açma, Okuma, Yazma ve Düzenleme İşlemleri",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://kerteriz.net/java-dosya-acma-okuma-yazma-ve-duzenleme-islemleri/",
+            "visit_count": 0
+         }, {
+            "date_added": "13315164371636571",
+            "date_last_used": "0",
+            "guid": "95ea906c-a588-4dd0-9bcc-9cd65e63a9db",
+            "id": "15",
+            "name": "Java - Dosya İşlemleri - Mert Topuz",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://merttopuz.com/yazilim/java/java-dosya-islemleri",
+            "visit_count": 0
+         }, {
+            "date_added": "13315255133920683",
+            "date_last_used": "0",
+            "guid": "de5a9ffb-d919-4c41-8d17-99abc34443a7",
+            "id": "16",
+            "name": "Nesneye Yönelik Programlamaya Giriş",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://web.cs.hacettepe.edu.tr/~bbm102/misc/java_notes_by_oa.pdf",
+            "visit_count": 0
+         }, {
+            "date_added": "13315339933624595",
+            "date_last_used": "0",
+            "guid": "8cb7629e-4422-4428-977c-3da51c67c45d",
+            "id": "17",
+            "name": "Excel Dosya Okuma | Dr. GÜRAY SONUGÜR",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://guraysonugur.aku.edu.tr/2014/03/15/68/",
+            "visit_count": 0
+         }, {
+            "date_added": "13321630030350340",
+            "date_last_used": "0",
+            "guid": "1330aec8-87b8-4f93-861b-054898aaa361",
+            "id": "18",
+            "name": "Java da Kelime Oyunu Yapıyoruz | DonanımHaber Forum",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://forum.donanimhaber.com/java-da-kelime-oyunu-yapiyoruz--68287878",
+            "visit_count": 0
+         }, {
+            "date_added": "13321983022307675",
+            "date_last_used": "0",
+            "guid": "da8a913d-f07b-40d8-96a6-bf2afe18ea0c",
+            "id": "19",
+            "name": "Yeni Başlayanlar ve İleri Düzey İçin En İyi 50 Java Projesi Fikri - GeeksforGeeks",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://www.geeksforgeeks.org/top-50-java-project-ideas-for-beginners-advanced/",
+            "visit_count": 0
+         }, {
+            "date_added": "13322062398575763",
+            "date_last_used": "0",
+            "guid": "b599b277-b861-4890-8752-f98a2996b155",
+            "id": "20",
+            "name": "En Kısa Yol Problemi ve Dijkstra Algoritması – Bilişim IO",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://bilisim.io/2017/01/14/en-kisa-yol-problemi-ve-dijkstra-algoritmasi/",
+            "visit_count": 0
+         }, {
+            "date_added": "13322065245926056",
+            "date_last_used": "0",
+            "guid": "14454390-73df-41de-9697-3864b32ebe16",
+            "id": "21",
+            "name": "Dijkstra Algoritması – Bilgisayar Kavramları",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://bilgisayarkavramlari.com/2010/05/13/dijkstra-algoritmasi-2/",
+            "visit_count": 0
+         }, {
+            "date_added": "13322066988708222",
+            "date_last_used": "0",
+            "guid": "0950a811-609a-41e8-a52a-468166183b0a",
+            "id": "22",
+            "name": "Dijsktra'nın algoritması",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://www.geeksforgeeks.org/dijkstras-shortest-path-algorithm-greedy-algo-7/",
+            "visit_count": 0
+         }, {
+            "date_added": "13322068451716375",
+            "date_last_used": "0",
+            "guid": "99c22da7-1f9e-4d2e-abf7-31393ece398e",
+            "id": "23",
+            "name": "Matrix veya Grid'e Giriş - Veri Yapısı ve Algoritmalar Eğitimi - GeeksforGeeks",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://www.geeksforgeeks.org/introduction-to-matrix-or-grid-data-structure-and-algorithms-tutorial/",
+            "visit_count": 0
+         }, {
+            "date_added": "13322069576721979",
+            "date_last_used": "0",
+            "guid": "c6d2eab8-4845-4419-aa05-c35ecc476bf2",
+            "id": "24",
+            "name": "Java Çok Boyutlu Dizi ile Labirent Oyunu Yapımı - KodSözlük",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://kodsozluk.com/mehmeterim/java-labirent-oyunu-yapimi",
+            "visit_count": 0
+         }, {
+            "date_added": "13322069909724731",
+            "date_last_used": "0",
+            "guid": "d4776fdc-4e72-46fd-9d6a-6e85889be3bd",
+            "id": "25",
+            "name": "Labirentte yol bulma kodu – Bilgisayar Kavramları",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://bilgisayarkavramlari.com/2011/11/04/labirentte-yol-bulma-kodu/",
+            "visit_count": 0
+         }, {
+            "date_added": "13322231676879324",
+            "date_last_used": "0",
+            "guid": "7a8f63b8-aa4c-4f50-9e59-256f771767a1",
+            "id": "26",
+            "name": "Flip Flop Devresi İle Alakalı Bilmek İstediğiniz Her Şey",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://maker.robotistan.com/flip-flop/",
+            "visit_count": 0
+         }, {
+            "date_added": "13322430187037445",
+            "date_last_used": "0",
+            "guid": "1e1834a9-12d6-4fe2-9d4b-4712f7f8f7d7",
+            "id": "27",
+            "name": "Java ile For - Foreach Döngüleri - Thecodeprogram",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://thecodeprogram.com/java-ile-for---foreach-donguleri",
+            "visit_count": 0
+         }, {
+            "date_added": "13322436473397488",
+            "date_last_used": "0",
+            "guid": "9eca1dd8-c3d2-464a-96fe-44861132d8e1",
+            "id": "28",
+            "name": "Programlama Paradigmaları. Paradigma, bazı problemleri çözmek veya… | by Yasin Kılıç | Medium",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://ysnklc53.medium.com/programlama-paradigmalar%C4%B1-57c8108ca3da#:~:text=Programlama%20paradigmas%C4%B1%2C%20bir%20programlama%20dilinin,ile%20problem%20%C3%A7%C3%B6zme%20yoluna%20gidilir.",
+            "visit_count": 0
+         }, {
+            "date_added": "13322438740792541",
+            "date_last_used": "0",
+            "guid": "97448986-f546-4484-993e-6fbe73cbed9d",
+            "id": "29",
+            "name": "Java'da Yığın Sınıfı - GeeksforGeeks",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://www.geeksforgeeks.org/stack-class-in-java/?ref=lbp",
+            "visit_count": 0
+         }, {
+            "date_added": "13322752282709807",
+            "date_last_used": "0",
+            "guid": "6f4f8148-b228-44cf-b109-25fa634187d3",
+            "id": "30",
+            "name": "Java'da Karakter Karakter Dosya Okuma ve Yazma | Fav10 | Favori Sosyal Platformunuz | FF - FavoriForumum",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://fav10.net/forum/threads/javada-karakter-karakter-dosya-okuma-ve-yazma.218732/",
+            "visit_count": 0
+         }, {
+            "date_added": "13322914443222988",
+            "date_last_used": "0",
+            "guid": "4915c726-4b4e-412c-be0d-3d17f9e88a51",
+            "id": "31",
+            "name": "vericekme.rar",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://www.dropbox.com/s/wii1cujl9hz4ivs/vericekme.rar?dl=0&file_subpath=%2Fvericekme%2FTest.java",
+            "visit_count": 0
+         }, {
+            "date_added": "13323125535532880",
+            "date_last_used": "0",
+            "guid": "0d12f98f-23fd-4296-b3ca-33296ed51b08",
+            "id": "32",
+            "name": "AWT",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "http://www.baskent.edu.tr/~tkaracay/etudio/ders/prg/java/ch26/awt/layout/gridlayout.html",
+            "visit_count": 0
+         }, {
+            "date_added": "13323197070108294",
+            "date_last_used": "0",
+            "guid": "e3346751-687b-46c9-8b96-a6ed503f53dc",
+            "id": "33",
+            "name": "Java'da Kendi Border'ımızı Yaratalım",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://serdarkuzucu.com/javada-kendi-borderimizi-yaratalim/",
+            "visit_count": 0
+         }, {
+            "date_added": "13323289527497903",
+            "date_last_used": "0",
+            "guid": "20cb0944-c8f6-41e6-81bc-b80ad659edda",
+            "id": "34",
+            "name": "java - Is there any way to force GridLayout to leave empty cells? - Stack Overflow",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://stackoverflow.com/questions/21516056/is-there-any-way-to-force-gridlayout-to-leave-empty-cells",
+            "visit_count": 0
+         }, {
+            "date_added": "13323787546640436",
+            "date_last_used": "0",
+            "guid": "92ee3692-28b5-40ff-8cb9-0a557fb96a11",
+            "id": "35",
+            "name": "Create UML diagrams online in seconds, no special tools needed.",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://yuml.me/diagram/scruffy/class/draw",
+            "visit_count": 0
+         }, {
+            "date_added": "13324161698199851",
+            "date_last_used": "0",
+            "guid": "c9ac6651-2e57-4b3b-92c3-d88e338eaeed",
+            "id": "36",
+            "name": "iLovePDF | PDF severler için online araçlar.",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://www.ilovepdf.com/tr",
+            "visit_count": 0
+         }, {
+            "date_added": "13324241218480471",
+            "date_last_used": "0",
+            "guid": "110e946a-69bf-44ed-afdd-a6df691db245",
+            "id": "37",
+            "name": "java sql",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://bilgisayarkavramlari.com/2009/07/09/java-ile-veritabani-baglantisi/",
+            "visit_count": 0
+         }, {
+            "date_added": "13324571753019664",
+            "date_last_used": "0",
+            "guid": "ae9cad15-fb17-46cf-89c0-fa3226792ec2",
+            "id": "38",
+            "name": "Arduino kodları – 2ZS Yazılım",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://www.2zsyazilim.com/blog/arduino/arduinoda-kullanilan-kodlar/",
+            "visit_count": 0
+         }, {
+            "date_added": "13324592522539030",
+            "date_last_used": "0",
+            "guid": "79e74ece-7737-4109-8ac1-9e34e4c674b1",
+            "id": "39",
+            "name": "Heyy Burdayız! :) Arduino, Raspberry Pi, Drone, Komponent, Motor Çeşitleri | Robocombo",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://www.robocombo.com/blog/icerik/arduino-7-segment-display-kullanimi",
+            "visit_count": 0
+         }, {
+            "date_added": "13324592980872315",
+            "date_last_used": "0",
+            "guid": "3ceb91fd-bd00-4f3b-b925-0f46520dae37",
+            "id": "40",
+            "name": "Arduino ile LDR Işık Sensörü Kullanımı - Arduino Projeleri | Robocombo",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://www.robocombo.com/blog/icerik/arduino-ile-ldr-isik-sensoru-kullanimi",
+            "visit_count": 0
+         }, {
+            "date_added": "13324935471172711",
+            "date_last_used": "0",
+            "guid": "69efec65-813a-4a13-862a-70f6b2077870",
+            "id": "41",
+            "name": "ARDUINO-OLED-MENU-DESIGN/CODES(KODLAR) at master · ArduinoHocam/ARDUINO-OLED-MENU-DESIGN · GitHub",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://github.com/ArduinoHocam/ARDUINO-OLED-MENU-DESIGN/blob/master/CODES(KODLAR)",
+            "visit_count": 0
+         }, {
+            "date_added": "13325105875769916",
+            "date_last_used": "0",
+            "guid": "e55b7e75-3cc0-4eef-a5ad-6398be6a57d8",
+            "id": "42",
+            "name": "OLED_I2C - Rinky-Dink Electronics",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "http://www.rinkydinkelectronics.com/library.php?id=79",
+            "visit_count": 0
+         }, {
+            "date_added": "13325709051881744",
+            "date_last_used": "0",
+            "guid": "93095f24-3c5d-4b58-84d5-b653e193373f",
+            "id": "43",
+            "name": "In-Depth: Interface OLED Graphic Display Module with Arduino",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://lastminuteengineers.com/oled-display-arduino-tutorial/",
+            "visit_count": 0
+         }, {
+            "date_added": "13325884650815211",
+            "date_last_used": "0",
+            "guid": "bb801f9d-147b-47b7-8b22-225fec724bef",
+            "id": "44",
+            "name": "Arduino Oled Ekran Kullanımı | SSD1306 Detaylı Tüm Fonksiyonlar",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://www.devrelerim.com/2022/11/arduino-oled-ekran-kullanimi-ssd1306.html",
+            "visit_count": 0
+         }, {
+            "date_added": "13326318429079101",
+            "date_last_used": "0",
+            "guid": "5a8641e1-9677-4551-85a5-ec018fc59459",
+            "id": "45",
+            "name": "2 Sınıf - Google Drive",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://drive.google.com/drive/folders/1Mrx_xlarIfzBt1F7H8b2OZ-ArvwXRQ26",
+            "visit_count": 0
+         }, {
+            "date_added": "13326587179018096",
+            "date_last_used": "0",
+            "guid": "05d0d0b5-ba48-45da-a732-1cb95e4b3b5c",
+            "id": "46",
+            "name": "KOCAELİ ÜNİVERSİTESİ - Google Drive",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://drive.google.com/drive/folders/1x_4fJW1srwrotax_ac3mGYZ6Y7s_06jT",
+            "visit_count": 0
+         }, {
+            "date_added": "13326983859291767",
+            "date_last_used": "0",
+            "guid": "2f2c558e-8f25-45d6-aca8-b96c24c0b489",
+            "id": "47",
+            "name": "Bernoulli dağılımı - Vikipedi",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://tr.wikipedia.org/wiki/Bernoulli_da%C4%9F%C4%B1l%C4%B1m%C4%B1",
+            "visit_count": 0
+         }, {
+            "date_added": "13327238643385880",
+            "date_last_used": "0",
+            "guid": "e7416e03-3068-4679-a572-fc866dc01340",
+            "id": "48",
+            "name": "B+ Tree Visualization",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://www.cs.usfca.edu/~galles/visualization/BPlusTree.html",
+            "visit_count": 0
+         }, {
+            "date_added": "13327943572269140",
+            "date_last_used": "0",
+            "guid": "98d38651-bbcb-4123-831f-a91fb4a338b3",
+            "id": "49",
+            "name": "mssql",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://www.yazilimkodlama.com/java/java-mysql-veritabani-baglantisi-select-insert-update-delete/",
+            "visit_count": 0
+         }, {
+            "date_added": "13328136494827601",
+            "date_last_used": "0",
+            "guid": "4fe2ccb3-60df-4c3f-9b37-ce9acb199cc8",
+            "id": "50",
+            "name": "sql sunucusu - java.sql.SQLException: jdbc:microsoft:sqlserver için uygun sürücü bulunamadı - Yığın Taşması",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://stackoverflow.com/questions/5616898/java-sql-sqlexception-no-suitable-driver-found-for-jdbcmicrosoftsqlserver",
+            "visit_count": 0
+         }, {
+            "date_added": "13329052175658243",
+            "date_last_used": "0",
+            "guid": "24b9020e-f7d8-424c-863b-4367a1f3cbf8",
+            "id": "51",
+            "name": "Untitled Workspace - Creately",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://app.creately.com/d/o1UykD9RV9B/edit",
+            "visit_count": 0
+         }, {
+            "date_added": "13330264938890025",
+            "date_last_used": "0",
+            "guid": "f932b2b0-0378-446c-a22a-31bfba85d051",
+            "id": "52",
+            "name": "Unpacking Steam'de",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://store.steampowered.com/app/1135690/Unpacking/",
+            "visit_count": 0
+         }, {
+            "date_added": "13330382955269544",
+            "date_last_used": "0",
+            "guid": "ab07e2d1-15f9-4eee-92b1-cbd21694133d",
+            "id": "53",
+            "name": "Bard",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://bard.google.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13330611634606932",
+            "date_last_used": "0",
+            "guid": "bd7a8d19-093a-489c-a595-3848a7c8b9f1",
+            "id": "54",
+            "name": "SQL’de Transaction ve ACID kavramı Nedir ? | by Furkan Alaybeg | Medium",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://furkanalaybeg.medium.com/sqlde-transaction-ve-acid-kavram%C4%B1-nedir-4c29e200c16f",
+            "visit_count": 0
+         }, {
+            "date_added": "13334696164137153",
+            "date_last_used": "0",
+            "guid": "0ab91906-f473-4bd2-8f13-10f053c146c5",
+            "id": "55",
+            "name": "Derinlemesine Java 4 : Web Programlama | Udemy",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://www.udemy.com/course/java-web-programlama/",
+            "visit_count": 0
+         }, {
+            "date_added": "13334697602320736",
+            "date_last_used": "0",
+            "guid": "7bea4a88-bd52-4841-a120-a779df603ebd",
+            "id": "56",
+            "name": "C# Programlama Dili : Temel, Orta, İleri Seviye | Udemy",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://www.udemy.com/course/csharp-programlama-dili/",
+            "visit_count": 0
+         }, {
+            "date_added": "13334697950409008",
+            "date_last_used": "0",
+            "guid": "95505821-f68e-4c20-8472-21e097fbe012",
+            "id": "57",
+            "name": "Android Mobil Uygulama Geliştirme Eğitimi | Java | 2023 | Udemy",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://www.udemy.com/course/android-mobil-uygulama-gelistirme-egitimi-java/",
+            "visit_count": 0
+         }, {
+            "date_added": "13335470838371279",
+            "date_last_used": "0",
+            "guid": "98326f2b-05c2-44fc-a7f4-75b2b6327092",
+            "id": "58",
+            "name": "Cheat Sheet",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://docs.emmet.io/cheat-sheet/",
+            "visit_count": 0
+         }, {
+            "date_added": "13335709351906025",
+            "date_last_used": "0",
+            "guid": "862a3ef3-e153-432f-82d9-03ac46a8dba5",
+            "id": "59",
+            "name": "Font Awesome",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://fontawesome.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13335714886646095",
+            "date_last_used": "0",
+            "guid": "d7718811-77c2-4e40-967b-198b30b62436",
+            "id": "60",
+            "name": "Bootstrap · The most popular HTML, CSS, and JS library in the world.",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://getbootstrap.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13339341049876948",
+            "date_last_used": "0",
+            "guid": "e1c6b961-72a1-4082-aee6-8a3bae6bdaec",
+            "id": "61",
+            "name": "Nimbus Look and Feel (The Java™ Tutorials > Creating a GUI With Swing > Modifying the Look and Feel)",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://docs.oracle.com/javase/tutorial/uiswing/lookandfeel/nimbus.html",
+            "visit_count": 0
+         }, {
+            "date_added": "13343057232540661",
+            "date_last_used": "0",
+            "guid": "6f075e85-7c39-46ae-9904-217ee63a2911",
+            "id": "62",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "emu8086 documentation",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "file:///C:/emu8086/documentation/start.html",
+            "visit_count": 0
+         }, {
+            "date_added": "13359285124662896",
+            "date_last_used": "0",
+            "guid": "9d202fd1-fcb5-45a2-b637-11b0172e3824",
+            "id": "63",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Motivation Buttons Report",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://panel.motivationbuttons.com/guest/GuestReport?param=0056c6fb-6027-4c5c-d58e-08dc678dd319",
+            "visit_count": 0
+         }, {
+            "date_added": "13359493924711750",
+            "date_last_used": "0",
+            "guid": "95020960-3c6c-4998-94cf-843d6818e094",
+            "id": "64",
+            "name": "Sunu.pptx - Microsoft PowerPoint Online",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://onedrive.live.com/edit?id=55AD7A777A9AC4F0!s8061bac92db449b3a68ddb8c8a11af37&resid=55AD7A777A9AC4F0!s8061bac92db449b3a68ddb8c8a11af37&cid=55ad7a777a9ac4f0&ithint=file%2Cpptx&nav=eyJzSWQiOjI1NiwiY0lkIjo1OTczNDU2NjV9&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3AvYy81NWFkN2E3NzdhOWFjNGYwL0VjbTZZWUMwTGJOSnBvM2JqSW9ScnpjQkNoMkM2M3MzVDlVWnBadkt3VFRhYlE_ZT1OYkJXVzYmbmF2PWV5SnpTV1FpT2pJMU5pd2lZMGxrSWpvMU9UY3pORFUyTmpWOQ&migratedtospo=true&wdo=2",
+            "visit_count": 0
+         }, {
+            "date_added": "13360365982853162",
+            "date_last_used": "0",
+            "guid": "e3537f8f-4824-4d09-8470-4708ec1a3b76",
+            "id": "65",
+            "name": "VİDEOLAR - Google Drive",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://drive.google.com/drive/folders/1Iu_VwYlkD0a-gk_k4adeJnyCEr27kHWR",
+            "visit_count": 0
+         }, {
+            "date_added": "13360365990856741",
+            "date_last_used": "0",
+            "guid": "e8df89da-cd6e-4071-a9fc-88101eb333a9",
+            "id": "66",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "GALA 21-22 - Google Drive",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://drive.google.com/drive/folders/1sgncieb9RqE1o0lnk6z6S79ruMALuyDI",
+            "visit_count": 0
+         }, {
+            "date_added": "13360365994373309",
+            "date_last_used": "0",
+            "guid": "a37a6e77-03ab-484c-bb3e-022cac7d04a1",
+            "id": "67",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Gala 22-23 - Google Drive",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://drive.google.com/drive/folders/1WOaYaQGYQHU9mMtHCeb6yLOxvcJmsLmj",
+            "visit_count": 0
+         }, {
+            "date_added": "13360783281617091",
+            "date_last_used": "13361384131724884",
+            "guid": "79c64663-33ca-4941-bbd6-32da83394104",
+            "id": "68",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "algoritma - Google Drive",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://drive.google.com/drive/folders/1gSCWzA3yScC53rhg2NotvEWUvp-X6j43",
+            "visit_count": 0
+         }, {
+            "date_added": "13366638012321486",
+            "date_last_used": "0",
+            "guid": "fc594659-e8e7-4124-9e72-aa1dcda39bdf",
+            "id": "69",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Siemens'te Kariyer | Sekiz kat",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://jobs.siemens.com/careerhub/profile-review?logout=false&pids=&displayPersona=own",
+            "visit_count": 0
+         }, {
+            "date_added": "13366796974087234",
+            "date_last_used": "0",
+            "guid": "4eb3452e-b06c-4063-b271-b85bfc9cf1b7",
+            "id": "70",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Klasör - Google Drive",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://drive.google.com/drive/folders/1J04jG79wSv7oq7VAjmsLYi6DwiMTz1gZ",
+            "visit_count": 0
+         }, {
+            "date_added": "13368632242995131",
+            "date_last_used": "0",
+            "guid": "2df4cac5-1a3a-4d33-a9ea-5bfc468e4a54",
+            "id": "71",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "CALCULATE function (DAX) - DAX | Microsoft Learn",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://learn.microsoft.com/en-us/dax/calculate-function-dax",
+            "visit_count": 0
+         }, {
+            "date_added": "13371911674407689",
+            "date_last_used": "0",
+            "guid": "4c007bb7-d268-44aa-9ff4-c69eb8a07905",
+            "id": "72",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "INFJ Kişilik Tipi - Kariyer Yeniden Yükleme",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://www.careerreload.com/infj-personality-type/",
+            "visit_count": 1
+         }, {
+            "date_added": "13372278903653420",
+            "date_last_used": "0",
+            "guid": "168c1821-2cfc-4a51-a38e-d35194ac02be",
+            "id": "73",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "AIDCARE",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://kocaeliuzem.sharepoint.com/sites/AIDCARE/Lists/lerleme%20izleyicisi%20listesi/AllItems.aspx",
+            "visit_count": 1
+         }, {
+            "date_added": "13372278907581758",
+            "date_last_used": "0",
+            "guid": "4717303c-ecb2-44af-b133-85e7e3a75c03",
+            "id": "74",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "AIDCARE Not Defteri",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://kocaeliuzem.sharepoint.com/sites/AIDCARE/_layouts/15/Doc.aspx?sourcedoc={b772bf0b-ea85-4dfc-80fb-e5749d768818}&action=edit&wd=target%28Ads%C4%B1z%20B%C3%B6l%C3%BCm.one%7C13a7c8cc-6ada-4dc3-973f-cdb7df8526fd%2FAds%C4%B1z%20Sayfa%7Ca14dac32-6ad4-4c1a-99e0-ce24fb283c15%2F%29&wdorigin=NavigationUrl",
+            "visit_count": 1
+         }, {
+            "date_added": "13374238883482339",
+            "date_last_used": "0",
+            "guid": "fb64219e-a562-4ee3-98c6-5f302de1443b",
+            "id": "75",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Posta - Medine Uzun - Outlook",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://outlook.office.com/mail/inbox/id/AAQkADRiZmQ2YzMzLTdmMWMtNGNhZi1hNjc4LTJhMjhjYjgzZDU2OQAQAH9oFbkVgvhBrShBymvlZOs%3D",
+            "visit_count": 1
+         }, {
+            "date_added": "13375540139618515",
+            "date_last_used": "13375570443287290",
+            "guid": "a3e8715e-1e87-4024-babd-fd3441c3a3d2",
+            "id": "76",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Vector icons - SVG, PSD, PNG, EPS & Icon Font - Thousands of free icons",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://www.flaticon.com/icons",
+            "visit_count": 2
+         } ],
+         "date_added": "13419012910905357",
+         "date_last_used": "0",
+         "date_modified": "13375540139618515",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Sık kullanılanlar çubuğu",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [ {
+            "date_added": "13341233690109450",
+            "date_last_used": "0",
+            "guid": "1ef30f00-09ef-4a1a-b3b9-5c25531c632a",
+            "id": "7",
+            "name": "sadikturan (Sadık Turan) · GitHub",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://github.com/sadikturan",
+            "visit_count": 0
+         }, {
+            "date_added": "13341749943007356",
+            "date_last_used": "0",
+            "guid": "f6a79e64-a96f-44f5-90de-1e0d4ee93134",
+            "id": "8",
+            "name": "yapbenzet.kocaeli.edu.tr",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "http://yapbenzet.kocaeli.edu.tr/wp-content/uploads/MATLAB.docx",
+            "visit_count": 0
+         }, {
+            "date_added": "13341749966004258",
+            "date_last_used": "0",
+            "guid": "0a7376e4-4695-4d63-9add-538af8018773",
+            "id": "9",
+            "name": "Robotlar için Matematik Temelleri – Yapay Zeka ve Benzetim Sistemleri Arge Lab",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://yapbenzet.org.tr/robotlar-icin-matematik-temelleri-2/",
+            "visit_count": 0
+         } ],
+         "date_added": "13419012910905357",
+         "date_last_used": "0",
+         "date_modified": "13341749966004258",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Diğer sık kullanılanlar",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13419012910905357",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobil sık kullanılanlar",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "workspaces_v2": {
+         "children": [  ],
+         "date_added": "13419014225746521",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "75aa6670-344f-549d-b742-660f029506ab",
+         "id": "77",
+         "name": "Çalışma alanları",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CkEKHgiIgQISCCSY2CqdAQAAKg4QABgBIAAoBjAAOABAABIAKhhVSTVkRGU4YjltcG1Za0lXems3anVnPT1IA6AGDBKOAQgDEokBChxuamdEdTg4ZUNydlhwODZwRDdmSEdjcUZwODg9EiQzODE0ZWI0Yy01ZGUzLTVmZjUtYjAyNi0wMTBjYTY2MzUxYjUYACAAKAAw6YuHmcgyOPHEs4XlL0DxxLOF5S9KHHl6TkIwMWNuNTRBN2NSVTB1VCsvUGdtVHRVbz1aAGUAAAAAwj4CYAAStQEISxKwAQocZmZCTmg1WmhrWWZ3TnhRYStsdWczMW5HQjBzPRIkZmI2NDIxOWUtYTU2Mi00ZWUzLTk4YzYtNWYzMDJkZTE0NDNiGAAgACgAMJWg/9vhMjjS2a7wqzJA0tmu8KsyShxPSW90blkxV01MK0pReDN3M2NHZmdQV3gyZ3M9WiciJf////8AAAAH+Ulsd2t5WndvTFRidUNVKzh6M0VEV01PQnNMVT1l4b23y8I+AmAAErUBCEkSsAEKHDBjaDJBMThaY2NKS09wRkRsRkgzR0JOd1BjZz0SJDE2OGMxODIxLTJjZmMtNGE1MS1hMzhlLWQzNTE5NGFjMDJiZRgAIAAoADDUt//b4TI4t/niyaQyQLf54smkMkocSDcxVk1qSzdpa09ZWWo5K0Nkcy92Tm93OEV3PVonIiX/////AAAAB+ZNdUdhamxGZGNXVitzUloxcDlXSzRZMkEwR3M9ZaH4QLDCPgJgABK1AQhFErABChxmdkN4RmVrcXprWnRrUDVvVUx1MDZJQzEraUE9EiRmYzU5NDY1OS1lOGU3LTQxMjQtOWU3Mi1hYTFkY2RhMzliZGYYACAAKAAw0Lf/2+EyOPbr/sePMkD26/7HjzJKHFQ2SVU0VFF3S1lHbVNFTWgzNktDeUowZCtHUT1aJyIl/////wAAAAb+c241dndRa1d4OFRkV1ROVnQvQlJudkZDNEljPWWTdfAXwj4CYAAStQEIRBKwAQocRUpTOUpUMFZkbU9MOVI4UnBRS2k4aFlDaXFFPRIkNzljNjQ2NjMtMzNjYS00OTQxLWJiZDYtMzJkYTgzMzk0MTA0GAAgACgAMNO3/9vhMji25p3g+TFAtuad4PkxShwwZmxuS3QwQU5Cc2tmelVseENtTTNDVFpoNnM9WiciJf////8AAAAG/U14ODVNd2w0RkYrQVBpMFNIY29xVXltRTVTVT1lEDD/5MI+AmAAErUBCEASsAEKHFdJTGxWTldKejhIbGRyeXhGcDZrQXhvbjk3MD0SJDk1MDIwOTYwLTNjNmMtNDk5OC05NGNmLTg0M2Q2ODE4ZTA5NBgAIAAoADDLt//b4TI40NS1+fQxQNDUtfn0MUocbjNQSkc3Vk1jWUdKLzFGRW44WDV5TVhwbGEwPVonIiX/////AAAABtt1MU1uRFd0bHVac0dXZ3JreFczRnR6VGd6Z3c9ZaQsjiHCPgJgABK1AQhIErABChxqUGE2eXN5c3p1OWhoajJYOGt6TWVnbWxJZ1E9EiQ0YzAwN2JiNy1kMjY4LTQ0YWEtOWZmNC1jNjllYjhhMDc5MDUYACAAKAAwyrf/2+EyONz61JqjMkDc+tSaozJKHGtDbCtLeGhSU285WEREbmVhZXUzYVIyNmZ5QT1aJyIl/////wAAAAfMa1AyMUVsd3lCTWJWV2s0dGRjWGxZUUdZWGswPWWKL+5Fwj4CYAAStQEIPxKwAQocT0lwQWRuSGl4MkpJOTNDME15QXJ5QUpBbjF3PRIkOWQyMDJmZDEtZmNiNS00NWEyLWI2MzctMTFiMDE3MmUzODI0GAAgACgAMMG3/9vhMjjXue2V9DFA17ntlfQxShxkN2xPMm03c1dBQ0NydEhMUjNNLzBaMXpydWs9WiciJf////8AAAAGtk9NUDJTdTdWMTVSZlZFZzZpRlJxYVpESmFHND1lBoZlk8I+AmAAErUBCDsSsAEKHGdKOGxYdDdqMFF0QnlHM2FCc2hLa1hZb0Rtbz0SJDg2MmEzZWYzLWUxNTMtNDMyZi04MmQ5LTAzYWM0NmE4ZGJhNRgAIAAoADDMt//b4TI4yMCg6rYxQMjAoOq2MUocTzRmeGJxdngrY3dyQm1PMjNkYlBMWFp0Z2FBPVonIiX/////AAAABftHK3prYk1rc0R5OW9UM0xJa25PUDBWTlRpblk9ZV57AvHCPgJgABK1AQg6ErABChw0NWZKTFZpM0Y1ZnEyQXJtYzJEbnlEeFJ4NG89EiQ5ODMyNmYyYi0wNWMyLTQ0ZmMtYTdmNC03NWIyYjYzMjcwOTIYACAAKAAw0bf/2+EyONayoOq2MUDWsqDqtjFKHE5tWTJWT1BDWkE2ODJvT1dLTGZJUDBybnJCUT1aJyIl/////wAAAAX3M2ZwSitVVk5qZHNmZ0o1TWcvU1J1SHNTdW9RPWUFuOxQwj4CYAAStQEIORKwAQocRGdFMkxmTW1oN0JnK0VlMTFDNjJndGFMNi9nPRIkOTU1MDU4MjEtZjY4ZS00YzIwLTg0NzItMjFlMDk3ZmJlMDEyGAAgACgAMM+3/9vhMji6sqDqtjFAurKg6rYxShxyWDRnM3JkcGkzeGpORFhES1RJZ25wVFplcHM9WiciJf////8AAAAF7lU5SVNWbTNGcTZveXdLemJRb0drSTdJd3A2MD1lBKLWB8I+AmAAErUBCEISsAEKHHhkYzduZE13cjVob2lvZ0M5c04wRTlpbXdZYz0SJGU4ZGY4OWRhLWNkNmUtNDA3MS1hOWZjLTg4MTAxZWIzMzNhORgAIAAoADCooP/b4TI4p6qgmfgxQKeqoJn4MUocWEJvd3FNRStNOEM5VmhkNG1iOU5pY0VvWG1zPVonIiX/////AAAABvZVUHRRL1BDRmQ4bmNRYjgyMi9UNDlmb1dlVnc9ZfqR3tvCPgJgABK1AQg3ErABChxGWk94M3orNHVrdnBuWlh2Y0xyMWpyZ0t4Rzg9EiQwYWI5MTkwNi1mNDczLTRiZDItOGYxMy0xMGYwNTNjMTQ2YzUYACAAKAAwzrf/2+EyOPGyoOq2MUDxsqDqtjFKHFk3Tno0WDhBL2lML1FKbzFoVTZBQUFidzhjUT1aJyIl/////wAAAAW7Q05jRDNnYUhVSHg0Y2hNTHh4S3NrVmtGQkpzPWUEotYHwj4CYAAStAEINhKvAQocUklZTEc4T0lNMU5iZnd0N0o4d05tdS9KRzlZPRIkYmQ3YThkMTktMDkzYS00ODljLWE1OTUtMzg0OGE3YzhiOWYxGAAgACgAMMi3/9vhMjiMs6DqtjFAjLOg6rYxShxDVG16T1F3bVBrdnJxMzNoM3Q5VEt4RTFPUXM9WiYiJP////8AAAAFd29QdTE0YUxWQkt2K216bWZrQXprWVVCcXQ4PWWCzkBSwj4CYAAStAEIRhKvAQocdEovZ241eEM3YTFHOXZJdnpmbGoyRVdqazlnPRIkNGViMzQ1MmUtYjA2Yy00MDYzLWIyNzEtYjg1YmZjOWNmMWI3GAAgACgAMKGg/9vhMjiKxuSTkDJAisbkk5AyShx5cHdKeWptN3ZlVjBKQm5zRFhXSmEzZnhhQ289WiYiJP////8AAAAHMVpOODA2dDNVaHdnUHljMy9xZ1EwTUdxZW1VPWX6kd7bwj4CYAAStAEINBKvAQocVDZkMjlTMEVqSUF5UndtaC9DeUdPczh2anlvPRIkZjkzMmIyYjAtMDM3OC00NDZjLWEyMmEtMzFiZmJhODVkMDUxGAAgACgAMMe3/9vhMjjitKDqtjFA4rSg6rYxShxJWENiV1JtQWtXbHB2dDRyY2lWcDBJY0JMc2c9WiYiJP////8AAAAFK0tZQ0RSbDdocUJLQVFOMW9JR1VMbXlJQnljPWVbkgSCwj4CYAAStQEIMBKwAQocU0FWRndMR085L1VFc0xmV0hUb0IwNjBhN3ZJPRIkZTc0MTZlMDMtMzA2OC00Njc5LWE1NzItZmM4NjZkYzAxMzQwGAAgACgAMMjDoOq2MTiQxqDqtjFAkMag6rYxShxnNytROWplYjhxbmRiVmJ0WFRRRDlxQ09YVjQ9WiciJf////8AAAAE9U1TbW5kYnNtcFJpcEVTWnM5NTdjVWVzK25uWT1lAAAAAMI+AmAAErUBCC8SsAEKHFlmZTIzOEpIcE94bHBVME1kQXZPVFJ0QmxsYz0SJDJmMmM1NThlLThmMjUtNDVkNi1hY2E4LWI5NmMyNGMwYjQ4ORgAIAAoADCWoP/b4TI4o7Wg6rYxQKO1oOq2MUocRkpEZ0FEUEl6aDBpRGhkVXNLU2hIL1RleEV3PVonIiX/////AAAABOtnR3NHK1RadHVGNHlOcUNQTzZ0YllkK1FpZTQ9ZUG6TMbCPgJgABK1AQgzErABChx6ZGdpR0JXUGZLV3g4ZWwrbk90K2grL3VxcU09EiQyNGI5MDIwZS1mN2Q4LTQyNGMtODYzYi00MzY3YTFmM2NiZjgYACAAKAAwxbf/2+EyON21oOq2MUDdtaDqtjFKHGw4TW1MQS9HWXEvSk9CSG1UY2FDWStaWDZ0TT1aJyIl/////wAAAAT+SGQyT2hlZUxLQzd1Snc1czE2bHR1aGdkRVF3PWWRwKVSwj4CYAASrgEIGRKpAQocUUxXOHNOSktISnA2Rk03V05VWmlxdGxKc29ZPRIkZDQ3NzZmZGMtNGU3Mi00NmZkLTlkNmEtNmU4NTg4OWJlM2JkGAAgACgAMJOxoOq2MTictqDqtjFAnLag6rYxShxtdDZtVDdwVWRMa2N6aDlBbll1ak1RSnduVFk9WiAiHv/9WEFIUXZKbTk1UVJIVkx3b3JWd0JwWnh4VWxBPWUAAAAAwj4CYAASsAEIKhKrAQocaUVEUHQ4RlZsbTlDUWxRQi92Zmx4VHU5ZVpBPRIkZTU1YjdlNzUtM2NjMC00ZWVmLWE1YWQtNjM5OGJlNmE1N2Q4GAAgACgAMMO3/9vhMjitxqDqtjFArcag6rYxShxXMWFwdGo0aXlDaFdtZ0l0NHpML2N0QXZ0MGc9WiIiIP////1oaWxEZWVobnQwdDlSbkZqdWxCbzVoV1BvMTg9ZbDA2PHCPgJgABKuAQgVEqkBChwreEF4MzJOTnhIUzNqYjhSTC81NCsraUxzcTQ9EiQxNDQ1NDM5MC03M2RmLTQxZGUtOTY5Ny0zODY0YjMyZWJlMTYYACAAKAAwp72g6rYxOJC+oOq2MUCQvqDqtjFKHFdleElDZXlzMWZoejJKSGZoeVNsRXlRUjg2RT1aICIe/9tVeDQ0ZzhPR0ZIelpEQ1YvUDk5OXJsMUlKWjg9ZQAAAADCPgJgABKwAQgoEqsBChxrSFp6d2tnb2dsTHo5S25nSnlFNTIwbUdaem89EiQzY2ViOTFmZC1iZDAwLTRmM2ItYjkyNS0wZjQ2NTIwZGFlMzcYACAAKAAwn6D/2+EyOIzAoOq2MUCMwKDqtjFKHHlnVHRjSkFJUjM1U0ExMjVwNkM5M2pTM2dMMD1aIiIg////9FNlZUJvYy9ybkJxM3VzNkdOWVVHSXBoRjRzaz1lusGSN8I+AmAAEq0BCAwSqAEKHGdNSi9pdi9IMnZpejU2bldweDdUZDl5SUQzOD0SJGNkMTIzNGE2LWQ3NzctNGU5Zi05Y2ZmLTcyNWRmZWE2MGQ4NBgAIAAoADDiuaDqtjE4obqg6rYxQKG6oOq2MUocWE5tQUo5SnhuL2J0azhpdzNaSENCamZTa3VZPVofIh26NUZVUUxrc3JBeGVkUnJTM3cvaktkd09DeWFVPWUAAAAAwj4CYAASsAEIJxKrAQocd0FMTE9MdkJGcmk1ck9HWUVFR1FvWkk1QmM0PRIkNzllNzRlY2UtNzczNy00MTA5LThhYzEtOWUzNGU0YzY3NGIxGAAgACgAMMK3/9vhMjj+tKDqtjFA/rSg6rYxShxiVHRjZ1NXanVNb05YcHc5akpVU1krSG5qbDg9WiIiIP///+lKTGJ2Q0p6dVRpR2xGVHJOWHZ1N05wcFZUcGs9ZbrBkjfCPgJgABK1AQgtErABChxmRFJrN2dhR2F4N0wycjVFMC9CNjJlTmVXSWs9EiQ1YTg2NDFlMS05Njc3LTQ1NTEtODVhNS1lYzAxOGZjNTk0NTkYACAAKAAwv7f/2+EyOM2/oOq2MUDNv6DqtjFKHGRpZW1NNUtLMnFGaEh4QTVlZFlqV2FEY3pSYz1aJyIl/////wAAAASsVXpTanJQU3ZxSldQc1hXb29VN0dvZUIrajJNPWX6kd7bwj4CYAASsAEIJhKrAQocbEU3YUVndzhjU0xvSnJnMjFvWW5qQXl2OEtzPRIkYWU5Y2FkMTUtZmIxNy00NmNmLTg5YzAtZmEzMjI2NzkyZWMyGAAgACgAMMC3/9vhMji1s6DqtjFAtbOg6rYxShwwcElCUzBmcG05Ulhva3ltcDZaTWdMYTJFRzQ9WiIiIP///9JMRjZJbmdaOExZYlovb1Q3c0VtcnQrbGs1cHM9ZfKTEdjCPgJgABK1AQguErABChxFLzU2VkVNMEozcldCSHYrYTR3WVFHb21qVEE9EiQwNWQwZDBiNS1iYTQ4LTQ1ZGEtYTczMi0xY2I5NWU0YjNiNWMYACAAKAAwxLf/2+EyOK2+oOq2MUCtvqDqtjFKHHdFNGFBNmdVMVRhVGgrU0E0Q3pjbkE2TldZYz1aJyIl/////wAAAATWNjJGQmFNUDNvMWVYR0ZMWjRGOEJwNFdlVWJrPWVfPAQ4wj4CYAAStQEITBKwAQocVWNrTXM2Q2E0NGRLbXVQclAzUWh5OWlWcFNVPRIkYTNlODcxNWUtMWU4Ny00MDI0LWJhYmQtZmQzNDQxYzNhM2QyGAAgACgAMNW3/9vhMjjOyv/b4TJAzsr/2+EyShxDTFViTjVpbG5zL29zdzhLSWV1MndUb1c1Q0U9WiciJf////8AAAAH/HNUZlkvSXU0ZXM3UFJ5NUQ0bGNhYjB4c0NsOD1l2RhPN8I+AmAAErABCCkSqwEKHGtKU2wrSkViZkpNVElTSmJwaHA2MGhWdEw2Yz0SJDY5ZWZlYzY1LTgxM2EtNGExMy04NjJhLTcwZjZiMjA3Nzg3MBgAIAAoADC+t//b4TI4lb+g6rYxQJW/oOq2MUocYkt0R3RMckM4ZlYrdDdWSE9TUU9aRjdCSG00PVoiIiD////6TCtRMEZDcTRzQTdwT0RXU1ExeWNlUXBvZ1FNPWWTVEPCwj4CYAASsAEIJRKrAQocaU5CSUhvQ1lhMGpycWxyTmdQbUQ2YktWTHlRPRIkMTEwZTk0NmEtNjliZi00NGVkLWFmZGQtYTZkZjY5MWRiMjQ1GAAgACgAMK69oOq2MTjqv6DqtjFA6r+g6rYxShxDNUFsaEdqMER2cFJheG9aOCt5U3dmdGR4aXc9WiIiIP///6RGOW1Gd3dBUThVVndXcnhUVWZWOWFkU1hCWUk9ZQAAAADCPgJgABK0AQgsEq8BChw3aGp1TEF1R2lTMDFKeE1hcy9sSHY5Q2htNk09EiRiYjgwMWY5ZC0xNDdiLTQ3YjctOGIyMi0yMjVmZWM3MjRiZWYYACAAKAAw0rf/2+EyONuzoOq2MUDbs6DqtjFKHFRVMm0vQ3F2bXQ1bFpsdHgrdHlzY0JkUGtNbz1aJiIk/////wAAAARZYTM1TXVyMWt2ck8yR0tuL0NDRVN2alQvL2c9ZdE5zB7CPgJgABK0AQg+Eq8BChxQWVFvenJ6MTFvUGkwaDV0VTFXMThLMk5hR3c9EiQ2ZjA3NWU4NS03YzM5LTQ2YWUtOTkwNC0yMTdlZTYzYTI5MTEYACAAKAAwuqXm27cxOIum5tu3MUCLpubbtzFKHERaUzg3YnpJRE5sZjBtY2pNU3IzNHBZcTJBcz1aJiIk/////wAAAAZsb0RSeSs2QTFMS0d5QTN2WFNGTnNrVk5veWs9ZQAAAADCPgJgABKvAQgjEqoBChxlQTRmdUNOeEYyVWl5akJnSmxlZVVOQUdzUkk9EiQ5MmVlMzY5Mi0yOGI1LTQwZmYtOGNiOS0wYTU1N2ZiOTZhMTEYACAAKAAwpqD/2+EyOPazoOq2MUD2s6DqtjFKHFE3c0NKRDA1b0VQT2kvUGo2dFZaWkloOTM5ST1aISIf///+RS9mei95ejFwamMyNzZGcm85UlBoWGpCRUpJPWXUTxD+wj4CYAAStQEIShKwAQocSFZPakpRNWhxUXcyS0NaOFkrMkE1WjM3L2tFPRIkNDcxNzMwM2MtZWNiMi00NGFmLWIxMzMtODVlN2UzYTc1YzAzGAAgACgAML23/9vhMjjtmOPJpDJA7ZjjyaQyShxDaHo1N0x6cWoxb2FkVENZa3poT0F6RW9MN3M9WiciJf////8AAAAH80ZEWGZvZGNkVTdxa09QRXljRGhUSjRkR1IvTT1lYZCbIsI+AmAAEq8BCCISqgEKHHJydFpJWU5jTy9ISHhVa25tVnpxUEN5UEEraz0SJDIwY2IwOTQ0LWM4ZjYtNDFlNi04MWJjLWI4MGFkNjU5ZWRkYRgAIAAoADC8t//b4TI4576g6rYxQOe+oOq2MUocZ1R6ZEZDTk5aeHU1eXlPRlZ5VXJ0RFZTdkM0PVohIh////1BUWxjb3hPWFYwd0wzSWhVaysrc1lraXFqTUE9ZQ/MNBTCPgJgABKvAQggEqoBChw5WFRhUG1XWExlbFpQbnA4eE1acCs0ZTdpc1U9EiQwZDEyZjk4Zi0yM2ZkLTQyOTYtYjNjYS0zMzI5NmVkNTFiMDgYACAAKAAwkLGg6rYxOMG1oOq2MUDBtaDqtjFKHEVuSURTdWMyNTFGVjM4ZlpzbDZaeTV0eUZxQT1aISIf///3SXlxZW84cllGd1JRa0ZWWXUvVkY4RFVaZjAwPWUAAAAAwj4CYAASjgEITRKJAQocd1JCclpMKzZQQTlhdktnak5QN0pYRExjZnZzPRIkNzJhNGUwY2MtMTlmOS01ODhkLWJjNjYtZGJmYzk5ZjEwMzA2GAAgACgAMLKS0fenMzjfktH3pzNA35LR96czShxubXg2NXNRRHZ4SThUZ0VlditBK250dG9TbjQ9WgBlAAAAAMI+AmAAEq8BCCQSqgEKHDlsR1pQMXBDU29hVGIyYkVJRDVvem1ZTnJ4WT0SJGM5YWM2NjUxLTJlNTctNGIzYi05MmMzLWQ4OGUzMzhlYWVlZBgAIAAoADCkoP/b4TI44M6g6rYxQODOoOq2MUocVUswcXc0Z2p2bHFJencveHlUSXZXMmpyMVJvPVohIh////9JS1BUd3ZXNUlzMktJZ1pqSXgwWnBvanBaNVk9ZcYUK9nCPgJgABKtAQgQEqgBChxxaTJBbDFtUXBOelJ1ZnNUZlFobmZIblg4bzQ9EiRkZTVhOWZmYi1kOTE5LTRjNDEtOGQxNy05OWFiYzM0NDQzYTcYACAAKAAw47mg6rYxOL26oOq2MUC9uqDqtjFKHFFCQjJ4RncyNTZMd0VNbFhjQ1IrMUYraXkyST1aHyId+2IxZmNTY1prU1ljMCs5c1JwRllFc0VEWUVqaz1lAAAAAMI+AmAAEq0BCA0SqAEKHGM0SldtYWZ4TlkxWXp3NDVwS042REFjdHBxVT0SJDZkNDBmYjk0LTgwYzctNDg5ZC1iNmI1LWUxOGZmMTA2ZDA2NBgAIAAoADCjoP/b4TI42rqg6rYxQNq6oOq2MUocTUhHNXpzandpUmM0UDBrUWtMZDRwVVFnN0hjPVofIh3dQ3RBYUdpRGo3MDFsd2lVWWtZbnFVeFdDOWRVPWWFsw8bwj4CYAASsAEIKxKrAQocOFRSbkxmSGYwNU1UVkRyZ1oxZmVrVXBwVVhzPRIkOTMwOTVmMjQtM2M1ZC00YjU4LTg0ZDUtYjY1M2UxOTMzNzNmGAAgACgAMKKg/9vhMjiRtKDqtjFAkbSg6rYxShxEVTRKQ3REOHA5TFR2TkhKUmdLRDNNMlF0TFU9WiIiIP////5BTmVST3d4a04rK1haa1E2TUJuUU9GcXFCWTg9ZXW8NszCPgJgABKvAQghEqoBChxYTVhBdyttRlNPZ0QzYmgxSDRxeVQxRmNBT1U9EiRlMzM0Njc1MS02ODdiLTQ2YzktOGI5Ni1hNmVkNTAzZjUzZGMYACAAKAAwm6D/2+EyOOLHoOq2MUDix6DqtjFKHGNPKys1VTg1NVVleFFidEdDdStldDVLQzdsbz1aISIf///7djFkdUNFb3dUWTRPdnR2RGwzaVk1MytTS2ZVPWWg4Cfgwj4CYAAStQEIPRKwAQocdWhCckFNODd1L3JoT2dZd3RiaWsvT1FoaVNRPRIkZTFjNmI5NjEtNzJhMS00MDgyLWFlZTYtOGEzYmFlNmJkYWVjGAAgACgAMKCg/9vhMjicwaDqtjFAnMGg6rYxShw4cGxxbWFXNHhOSk85Q3c4MjlZSS8wT0ExR1U9WiciJf////8AAAAF/jhENlMrcFl4aFIvVDViTGRNQXQzL2p2eExmQT1lN3DNFcI+AmAAErQBCDUSrwEKHDlKMmN5QU56S3ZoN0ZxY2ZiRWptZUVDTmEyQT0SJGFiMDdlMmQxLTE1ZjktNGVlZS05MmIxLWNiZDIxNjk0MTMzZBgAIAAoADCdoP/b4TI4rLSg6rYxQKy0oOq2MUocakNOK3FwQnFYaUduM0ZzOXJ6eGxUejlBQXJrPVomIiT/////AAAABTlIRFZFV0lhR09qZUc1SFl1cGFxakszL3p0cz1lC2QmDcI+AmAAEq4BCBQSqQEKHHRxcTF3QjhIc2lxU0NYNHNVQXFUTWczOGo3az0SJGI1OTliMjc3LWI4NjEtNDg5MC04NzUyLWY5OGEyOTk2YjE1NRgAIAAoADCcoP/b4TI4o8eg6rYxQKPHoOq2MUocci9aUnFPVzI0MktJYmJuT3FEalN3OVd0TFlzPVogIh7/tlZqVEdVaDZtL0IxY0hoSzlsUk9PQjIzRTkwVT1lezW6FsI+AmAAEq4BCBoSqQEKHDdTU0Q5VVpJUWZhRzBFOFNra0xQTHpHWGVpQT0SJDdhOGY2M2I4LWFhNGMtNGY1MC05ZTU5LTI1NmY3NzE3NjdhMRgAIAAoADDJt//b4TI48r2g6rYxQPK9oOq2MUocUWpmN2pjTWR2RENnTkRRRmY0SDgrRXlQeFFvPVogIh7//ldOQWZrNDNYVUdZWEdrQVVxYm8vVTNXTUJvcz1lbAHLisI+AmAAEq4BCBgSqQEKHEVJSldvV1hrNlQ2OGpJUVlNQ0tCcGYwYkE5bz0SJGM2ZDJlYWI4LTQ4NDUtNDQxOS1hYTA1LWMzNWVjYzQ3NmJmMhgAIAAoADCZoP/b4TI4zbag6rYxQM22oOq2MUocaDVxQVhMdnRRWXl3RjlibEFvVDZEWkZSeUdFPVogIh7/+3NLMnNkbXZHd0VtSDlhRDFSbmFWVFprT2VEVT1l7ipuasI+AmAAErUBCEcSsAEKHHljNFdaZVpSNWkyYnRSNENSbk5aeHZLRndKYz0SJDJkZjRjYWM1LTFhM2EtNGQzMy1hOWVhLTViZmM0NjhlNGE1NBgAIAAoADCaoP/b4TI4mKj0/pYyQJio9P6WMkocZ2xQZmZLQktxRlZ0N0UxenU5RWVBRlBHZnZ3PVonIiX/////AAAAB5grSXJNSjdWd0ZKMXpzd3ptd29meGtUc3BDKzg9Zacc0hnCPgJgABKuAQgbEqkBChxiTE9ydS9aSjgvL0tCK0RGZXFsQU85aldFTkE9EiQxZTE4MzRhOS0xMmQ2LTRmZTItOWQ0Yi00NzEyZjdmOGY3ZDcYACAAKAAwp6D/2+EyOMq+oOq2MUDKvqDqtjFKHGp1ak9OcjUyVm5ybnBmVk54Y01WaGtuOURJTT1aICIe//9rUDk2TktFTzlGRzNBZ01jV1g5Tm5CaUJQOFk9Zfl1vILCPgJgABKvAQgeEqoBChwrQ2I5Zm95MjNTY2FoUEpBQTUyUlNpVFF2aEE9EiQ2ZjRmODE0OC1iMjI4LTQ0Y2YtYjEwOS0yNWZhNjM0MTg3ZDMYACAAKAAwzbf/2+EyOIHBoOq2MUCBwaDqtjFKHGtLY0luTzFtbWRVU2hmQXlzOHlzNGhGMTMrRT1aISIf///ccEZ2eCtSSmtYZXUrd01vVWdkSG1zenFwd1d3PWX5IXzGwj4CYAASrQEIDhKoAQocMlpWUUxvTHJnSUEvRFQreE9PVGZrQ1hVZjY0PRIkOTVjMDJhMzQtMzFhZi00YjMzLTk4MmEtNmVlOGRjZjBmMDI1GAAgACgAMJOg/9vhMjiEu6DqtjFAhLug6rYxShx3L0xKcnNKbU1GZGc4aTE3VGhOamk2UUtKZlE9Wh8iHe5jOTdmTkhKSHFrc0R3UCtjWUJFZFh2L0NhZTA9ZcWvW2XCPgJgABKtAQgREqgBChxSSFlvV3NURjVhUXh3ekRtRE5mVnJUUURVZ1U9EiQ4Y2I3NjI5ZS00NDIyLTQ0MjgtOTc3Yy0zZGE1MWM2N2M0NWQYACAAKAAwnqD/2+EyOM7GoOq2MUDOxqDqtjFKHDFiVVZXU3lsNThOVmNNQmVDSzMzVTRtaFlqRT1aHyId/XRxTlpsNHNlc1VNTDdZTDFtVjZoSlI2cHZoQT1l2WN+osI+AmAAEqwBCAgSpwEKHHZmODlFZURjTm9kZ1dsVDdKWWpvRVZleEc4OD0SJGY2YTc5ZTY0LWE5NmYtNDRmNS05MGRlLTFlMGQ0ZWU5MzEzNBgAIAAoADDzyaDqtjE4w86g6rYxQMPOoOq2MUocWWxEL1R6aWwwWHF4T0MySzFocHFNMnpMVklZPVoeIhxZU21jZkR2aklPWnVPYU5QUys0SnJWcnB2QkU9ZQAAAADCPgJgABKtAQgPEqgBChxFMC9OYUlkMG1MckVPUWM2RjRBYU1Hbk5lbjA9EiQ5NWVhOTA2Yy1hNTg4LTRkZDAtOWJjYy05Y2Q2NWU2M2E5ZGIYACAAKAAwmKD/2+EyOMHBoOq2MUDBwaDqtjFKHEszdURVMFNXWENSYjRwd0dLaS9qTDlSK2F2ND1aHyId92daNkxaSnZwVE5leGxYSm1OWktZcjB3Yy9kMD1lVcGUs8I+AmAAErUBCDgSsAEKHFNic1lJbEVnSi9ucmZVVFJUbGN2Ky9zUHZoUT0SJDdiZWE0YTg4LWJkNTItNDg0MS1hMTIwLWE3NzlkZjYwM2ViZBgAIAAoADDGt//b4TI4ps+g6rYxQKbPoOq2MUoca0hkTGJVRUk3MkE5R29GWERibHhHQm5jTHY4PVonIiX/////AAAABd1LTUpxSFFEdFdBVXZZKzEyaWhvUFlUbUdDR0E9ZQSi1gfCPgJgABKvAQgfEqoBChxWY1JDMU9OYjlLelJDZnBIWi9XUEMxVnUvWUk9EiQ0OTE1YzcyNi00YjRlLTQxMmMtYmUwZC0zZDE3ZjllODhhNTEYACAAKAAwl6D/2+EyOOrGoOq2MUDqxqDqtjFKHDNveDFJSnJqOGl4SE9oczJ0dGZ0bkxBOTRJQT1aISIf///udU9UWWJ5YVdudjNzK2E0ZnhSd3FsM210dnBzPWUZuczAwj4CYAASrAEICxKnAQocV25kNWU2NHBKdVJCRk82NGtRNDhkWGdWdFVJPRIkNDZlZjliZGMtMjI0My00ZjE2LWFjNmQtZjk1ZDg0OTU3MWIxGAAgACgAMOiY8d27Mjij9KrvsjFAo/Sq77IxShxoTFpnSWtyenBXWThSMElZVHBIdlZTRUNKOUk9Wh4iHHR5cDVzWUJWR3g5dlJxbjlRWmlBQ1FEbDdQZz1lVNVgPsI+AmAAEq4BCBcSqQEKHHBtNEVWc0ZCc1Blc0d4dUJyR1g0VGJLVWNWVT0SJDk5YzIyZGE3LTFmOWUtNGQyZS1hYmY3LTMxMzkzZWNlMzk4ZRgAIAAoADCUoP/b4TI4h8eg6rYxQIfHoOq2MUocY0ZLTWxIanJVa3FxWkFjb09YZ0RiS0hDRDZvPVogIh7/9ktrZyt5a05OQXNSV0ZQWFQyQTFJbnZMbkFYMD1lWLIIusI+AmAAEq8BCB0SqgEKHFVtS3VJZ3ArVHJkaEU2SHpsZ2t3eExqNGUrcz0SJDk3NDQ4OTg2LWY1NDYtNDQ4NC05OTNlLTZmYmU3M2NiZWQ5ZBgAIAAoADCloP/b4TI45cCg6rYxQOXAoOq2MUoccHE0NEZlOUxIUC91dXRDYWxOWGZBeWVzSTJZPVohIh///7k4TVUvZzlWZ0xTR2pqVmdOcTNvRHNqNXFyVWc9ZViyCLrCPgJgABKOAQgCEokBChxZY1NUb252RVNQd3FDczRMMmNyVmh2NjhMOTg9EiQ2OTc4MmIzZi1kNjUwLTVkMWYtYWZmMS0xMDMwNzBkYzJmN2IYACAAKAAw64uHmcgyOO7Fs4XlL0DuxbOF5S9KHG9QVmtod0JSYlY2NUtDV1IyK0lPTkhXb091OD1aAGUAAAAAwj4CYAASrAEIChKnAQocb0FPNUI3clhNWU9XU05HcmdiYzA3TlJMS0ZJPRIkMGUyNWYxMjEtNDc2My00MGJmLWE2YmEtYWNjZTM5NTliOGE2GAAgACgAMJKg/9vhMjjs86rvsjFA7POq77IxShxBVElqL2hTN0VUYkR0ZE1hSG1SRmVVWTdNaEU9Wh4iHGZTZHlJODJPRHp4L1d1YTExdUlYazE1b3ZMZz1l3+XaEMI+AmAAEq4BCBwSqQEKHE1wSDdGNy9FRlg2MWkxdEFORmtwdjF4REhiND0SJDllY2ExZGQ4LWMzZDItNDY0YS05NmZlLTQ0ODYxMTMyZDhlMRgAIAAoADCRoP/b4TI4+LWg6rYxQPi1oOq2MUocSVNuVXpXVWZybkxyS3M1b0pIZWFsajFQQ093PVogIh7//3J6OTI1QWVQMlhFSkxYMVVUaHphS29ObDdXQT1lgs5AUsI+AmAAEq4BCBYSqQEKHC9kT0RBdG9VeVNndTZSaVlENlh2M2JxQXg4Yz0SJDA5NTBhODExLTYwOWEtNDFlOC1hNTJhLTQ2ODE2NjE4M2IwYRgAIAAoADCPoP/b4TI4/c6g6rYxQP3OoOq2MUocYzRndTM3OW5kNjFoQ1lkOC83WkI5U1FlN21jPVogIh7/7Vgxb2RLMVNRdWd2eWs5UThwa1NhQjN5ZjZQST1lWLIIusI+AmAAEo4BCAESiQEKHHl4Si82ZnZrZWNyN2twNUVRekI0dFdMcGRiRT0SJDQ3NTE0MTNlLWMwOWUtNTExYS04M2RiLTgxMDRkYTEwOGU4NBgAIAAoADDqi4eZyDI4r8WzheUvQK/Fs4XlL0ocYVJDV0xnaEY5YjVJbnFLSUR2dUovanZRa0ZjPVoAZQAAAADCPgJgABKsAQgHEqcBChxYVGVUSmxWcTV1ZEtmWW9UTVYvcDIvK0pYc0U9EiQxZWYzMGYwMC0wOWVmLTRhMWEtYjNiOS01YzI1NTMxYzYzMmEYACAAKAAw7frxvLgyOICyoOq2MUCAsqDqtjFKHHk3R3J3SUdjaEdnSDNadE56bWlPa0pVSU13QT1aHiIcMnpKN0VHbkZ5MlBlbTVNQ0lTcnVsbjltOXhZPWWTVEPCwj4CYAAStQEIQxKwAQocL05ZTWg0N3pYMjcxWDRUZVVRZ2FGa1JCS2FJPRIkYTM3YTZlNzctMDNhYi00ODRjLWJiM2UtMDIyY2FjN2QwNGExGAAgACgAMI6g/9vhMjiQxaCZ+DFAkMWgmfgxShxNemdVV3pYUjhnay8wUno4UUthRVdRUFFsV0U9WiciJf////8AAAAG+1c3cFIzNHFzdk92N0dibVkzOEJ1cEZ6QTZsTT1l+pHe28I+AmAAErUBCDISsAEKHFk4VXFxSDY0MC9TTmozbnlvek1XRXJubHd2RT0SJDRmZTJjY2IzLTYwZGYtNGMzZi05YjM3LWNlOWFjYjE5OWNjOBgAIAAoADCNoP/b4TI4xrSg6rYxQMa0oOq2MUocaldEM2xkOW1ZaUxNajcvRFJvQktoR2FYNEdrPVonIiX/////AAAABP1JTUlBSE9oSmxsSlQyUWhlMnVlaG9oRXByWTQ9ZQ/MNBTCPgJgABK1AQhBErABChxuSThYUHFhSGs0ZW5UWHZscFpLc05FWUlwQWM9EiRlMzUzN2Y4Zi00ODI0LTRkMDktODQ3MC00NzA4ZWMxYTNiNzYYACAAKAAwjKD/2+EyOL7sn5n4MUC+7J+Z+DFKHEdKZ3R1aEN6V3U2eTFnQjFoVXpzNEtWSEc3UT1aJyIl/////wAAAAbtRXJYUzN0TFlNSDczOWthRjBESXcrZjQvLzlnPWX6kd7bwj4CYAASrAEICRKnAQocZVFMRWZUN2sxS0h5aGZXazJ5T2dBTGVTVTdzPRIkMGE3Mzc2ZTQtNDY5NS00ZDYzLTlhZGQtNTM4YWY4MDE4NzczGAAgACgAMIKxoOq2MTiesqDqtjFAnrKg6rYxShxBei91ZEdLc2YxYllTVTA0M21heGVqckt4dDg9Wh4iHFpGNzM1MjJudUNteHRuZlFMUnF0U3N2U2hRND1lfN5kzsI+AmAAEq0BCBMSqAEKHFplTnJzYzBhaCtvRUVuT0NmK2ZzRHAvbEZOTT0SJGRhOGE5MTNkLWYwN2ItNDBkOC05NmE2LWJmMmFmZTE4ZWEwYxgAIAAoADCLoP/b4TI4sb+g6rYxQLG/oOq2MUocdXd4RTE5em9VaHlVN2FpMmNReU1TaHo2enZVPVofIh3/bEFZdjM1YlZtL3pEcHcwblk0UjZ0eFFXbWRZPWVYsgi6wj4CYAAStQEIPBKwAQocT2FRWTZFMGxlcENVN2RZQ1VTcStsY3haNFFFPRIkZDc3MTg4MTEtNzdjMi00ZTQwLTk2N2ItMTk4YjMwYjYyNDM2GAAgACgAMJCg/9vhMjj/x6DqtjFA/8eg6rYxShxhQVF5aHgwN1Nta09wQzhwVkp5VFJyMENuQk09WiciJf////8AAAAF/VZGZXpOMU52V1dCWlVXcVB5UWNFZ0F5MlhuWT1lyK88ZcI+AmAAErUBCDESsAEKHFhKMElZK1FxK05mTGV5VjZQUERxTFpvM0NEZz0SJDk4ZDM4NjUxLWJiY2ItNDEyMy04MzFmLWE5MWZiNGEzMzhiMxgAIAAoADCKoP/b4TI4qcCg6rYxQKnAoOq2MUocQ2xKcDFyOTNWci83Z3QvbWt6UWRLUFZzUUFrPVonIiX/////AAAABPp4MFV4MWh3UkhiZ0pOb2xGcjh2cERaKzlZanM9Zad78R/CPgJgABKtAQgSEqgBChxEUi9MOEJ5U3NvcUZKcTJ3cVRXT0xVNWJWNlk9EiQxMzMwYWVjOC04N2I4LTRmOTMtODYxYi0wNTQ4OThhYWEzNjEYACAAKAAwiaD/2+EyOMbHoOq2MUDGx6DqtjFKHGIrOENyVERNQ2Z4dUQ0eDd2bDNDdDRUellGYz1aHyId/nJBbGh6SDdhZ0syUzJFU21MWEltK0I2Zmprbz1luu3KUsI+AmAAMAA4AA==",
+   "version": 1
+}

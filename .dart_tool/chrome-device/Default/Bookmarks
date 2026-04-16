@@ -1,0 +1,641 @@
+{
+   "checksum": "c18d6fbbf9ce0f0b6942d5f3f65858fd",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13341755975154221",
+            "date_last_used": "0",
+            "guid": "0e25f121-4763-40bf-a6ba-acce3959b8a6",
+            "id": "10",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Giriş",
+            "type": "url",
+            "url": "https://wifi.gsb.gov.tr/login.html"
+         }, {
+            "date_added": "13341756010471716",
+            "date_last_used": "0",
+            "guid": "46ef9bdc-2243-4f16-ac6d-f95d849571b1",
+            "id": "11",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Yeni sekme",
+            "type": "url",
+            "url": "edge://newtab/"
+         }, {
+            "date_added": "13310318944744523",
+            "date_last_used": "0",
+            "guid": "cd1234a6-d777-4e9f-9cff-725dfea60d84",
+            "id": "12",
+            "name": "C Programlama",
+            "type": "url",
+            "url": "https://www.bilgigunlugum.net/prog/cprog/c_stdkut/string"
+         }, {
+            "date_added": "13310997596305096",
+            "date_last_used": "0",
+            "guid": "6d40fb94-80c7-489d-b6b5-e18ff106d064",
+            "id": "13",
+            "name": "Elektrik-Elektronik-Robotik-Kodlama",
+            "type": "url",
+            "url": "http://elektronikderslerim.blogspot.com/"
+         }, {
+            "date_added": "13315164243892064",
+            "date_last_used": "0",
+            "guid": "95c02a34-31af-4b33-982a-6ee8dcf0f025",
+            "id": "14",
+            "name": "Java Dosya Açma, Okuma, Yazma ve Düzenleme İşlemleri",
+            "type": "url",
+            "url": "https://kerteriz.net/java-dosya-acma-okuma-yazma-ve-duzenleme-islemleri/"
+         }, {
+            "date_added": "13315164371636571",
+            "date_last_used": "0",
+            "guid": "95ea906c-a588-4dd0-9bcc-9cd65e63a9db",
+            "id": "15",
+            "name": "Java - Dosya İşlemleri - Mert Topuz",
+            "type": "url",
+            "url": "https://merttopuz.com/yazilim/java/java-dosya-islemleri"
+         }, {
+            "date_added": "13315255133920683",
+            "date_last_used": "0",
+            "guid": "de5a9ffb-d919-4c41-8d17-99abc34443a7",
+            "id": "16",
+            "name": "Nesneye Yönelik Programlamaya Giriş",
+            "type": "url",
+            "url": "https://web.cs.hacettepe.edu.tr/~bbm102/misc/java_notes_by_oa.pdf"
+         }, {
+            "date_added": "13315339933624595",
+            "date_last_used": "0",
+            "guid": "8cb7629e-4422-4428-977c-3da51c67c45d",
+            "id": "17",
+            "name": "Excel Dosya Okuma | Dr. GÜRAY SONUGÜR",
+            "type": "url",
+            "url": "https://guraysonugur.aku.edu.tr/2014/03/15/68/"
+         }, {
+            "date_added": "13321630030350340",
+            "date_last_used": "0",
+            "guid": "1330aec8-87b8-4f93-861b-054898aaa361",
+            "id": "18",
+            "name": "Java da Kelime Oyunu Yapıyoruz | DonanımHaber Forum",
+            "type": "url",
+            "url": "https://forum.donanimhaber.com/java-da-kelime-oyunu-yapiyoruz--68287878"
+         }, {
+            "date_added": "13321983022307675",
+            "date_last_used": "0",
+            "guid": "da8a913d-f07b-40d8-96a6-bf2afe18ea0c",
+            "id": "19",
+            "name": "Yeni Başlayanlar ve İleri Düzey İçin En İyi 50 Java Projesi Fikri - GeeksforGeeks",
+            "type": "url",
+            "url": "https://www.geeksforgeeks.org/top-50-java-project-ideas-for-beginners-advanced/"
+         }, {
+            "date_added": "13322062398575763",
+            "date_last_used": "0",
+            "guid": "b599b277-b861-4890-8752-f98a2996b155",
+            "id": "20",
+            "name": "En Kısa Yol Problemi ve Dijkstra Algoritması – Bilişim IO",
+            "type": "url",
+            "url": "https://bilisim.io/2017/01/14/en-kisa-yol-problemi-ve-dijkstra-algoritmasi/"
+         }, {
+            "date_added": "13322065245926056",
+            "date_last_used": "0",
+            "guid": "14454390-73df-41de-9697-3864b32ebe16",
+            "id": "21",
+            "name": "Dijkstra Algoritması – Bilgisayar Kavramları",
+            "type": "url",
+            "url": "https://bilgisayarkavramlari.com/2010/05/13/dijkstra-algoritmasi-2/"
+         }, {
+            "date_added": "13322066988708222",
+            "date_last_used": "0",
+            "guid": "0950a811-609a-41e8-a52a-468166183b0a",
+            "id": "22",
+            "name": "Dijsktra'nın algoritması",
+            "type": "url",
+            "url": "https://www.geeksforgeeks.org/dijkstras-shortest-path-algorithm-greedy-algo-7/"
+         }, {
+            "date_added": "13322068451716375",
+            "date_last_used": "0",
+            "guid": "99c22da7-1f9e-4d2e-abf7-31393ece398e",
+            "id": "23",
+            "name": "Matrix veya Grid'e Giriş - Veri Yapısı ve Algoritmalar Eğitimi - GeeksforGeeks",
+            "type": "url",
+            "url": "https://www.geeksforgeeks.org/introduction-to-matrix-or-grid-data-structure-and-algorithms-tutorial/"
+         }, {
+            "date_added": "13322069576721979",
+            "date_last_used": "0",
+            "guid": "c6d2eab8-4845-4419-aa05-c35ecc476bf2",
+            "id": "24",
+            "name": "Java Çok Boyutlu Dizi ile Labirent Oyunu Yapımı - KodSözlük",
+            "type": "url",
+            "url": "https://kodsozluk.com/mehmeterim/java-labirent-oyunu-yapimi"
+         }, {
+            "date_added": "13322069909724731",
+            "date_last_used": "0",
+            "guid": "d4776fdc-4e72-46fd-9d6a-6e85889be3bd",
+            "id": "25",
+            "name": "Labirentte yol bulma kodu – Bilgisayar Kavramları",
+            "type": "url",
+            "url": "https://bilgisayarkavramlari.com/2011/11/04/labirentte-yol-bulma-kodu/"
+         }, {
+            "date_added": "13322231676879324",
+            "date_last_used": "0",
+            "guid": "7a8f63b8-aa4c-4f50-9e59-256f771767a1",
+            "id": "26",
+            "name": "Flip Flop Devresi İle Alakalı Bilmek İstediğiniz Her Şey",
+            "type": "url",
+            "url": "https://maker.robotistan.com/flip-flop/"
+         }, {
+            "date_added": "13322430187037445",
+            "date_last_used": "0",
+            "guid": "1e1834a9-12d6-4fe2-9d4b-4712f7f8f7d7",
+            "id": "27",
+            "name": "Java ile For - Foreach Döngüleri - Thecodeprogram",
+            "type": "url",
+            "url": "https://thecodeprogram.com/java-ile-for---foreach-donguleri"
+         }, {
+            "date_added": "13322436473397488",
+            "date_last_used": "0",
+            "guid": "9eca1dd8-c3d2-464a-96fe-44861132d8e1",
+            "id": "28",
+            "name": "Programlama Paradigmaları. Paradigma, bazı problemleri çözmek veya… | by Yasin Kılıç | Medium",
+            "type": "url",
+            "url": "https://ysnklc53.medium.com/programlama-paradigmalar%C4%B1-57c8108ca3da#:~:text=Programlama%20paradigmas%C4%B1%2C%20bir%20programlama%20dilinin,ile%20problem%20%C3%A7%C3%B6zme%20yoluna%20gidilir."
+         }, {
+            "date_added": "13322438740792541",
+            "date_last_used": "0",
+            "guid": "97448986-f546-4484-993e-6fbe73cbed9d",
+            "id": "29",
+            "name": "Java'da Yığın Sınıfı - GeeksforGeeks",
+            "type": "url",
+            "url": "https://www.geeksforgeeks.org/stack-class-in-java/?ref=lbp"
+         }, {
+            "date_added": "13322752282709807",
+            "date_last_used": "0",
+            "guid": "6f4f8148-b228-44cf-b109-25fa634187d3",
+            "id": "30",
+            "name": "Java'da Karakter Karakter Dosya Okuma ve Yazma | Fav10 | Favori Sosyal Platformunuz | FF - FavoriForumum",
+            "type": "url",
+            "url": "https://fav10.net/forum/threads/javada-karakter-karakter-dosya-okuma-ve-yazma.218732/"
+         }, {
+            "date_added": "13322914443222988",
+            "date_last_used": "0",
+            "guid": "4915c726-4b4e-412c-be0d-3d17f9e88a51",
+            "id": "31",
+            "name": "vericekme.rar",
+            "type": "url",
+            "url": "https://www.dropbox.com/s/wii1cujl9hz4ivs/vericekme.rar?dl=0&file_subpath=%2Fvericekme%2FTest.java"
+         }, {
+            "date_added": "13323125535532880",
+            "date_last_used": "0",
+            "guid": "0d12f98f-23fd-4296-b3ca-33296ed51b08",
+            "id": "32",
+            "name": "AWT",
+            "type": "url",
+            "url": "http://www.baskent.edu.tr/~tkaracay/etudio/ders/prg/java/ch26/awt/layout/gridlayout.html"
+         }, {
+            "date_added": "13323197070108294",
+            "date_last_used": "0",
+            "guid": "e3346751-687b-46c9-8b96-a6ed503f53dc",
+            "id": "33",
+            "name": "Java'da Kendi Border'ımızı Yaratalım",
+            "type": "url",
+            "url": "https://serdarkuzucu.com/javada-kendi-borderimizi-yaratalim/"
+         }, {
+            "date_added": "13323289527497903",
+            "date_last_used": "0",
+            "guid": "20cb0944-c8f6-41e6-81bc-b80ad659edda",
+            "id": "34",
+            "name": "java - Is there any way to force GridLayout to leave empty cells? - Stack Overflow",
+            "type": "url",
+            "url": "https://stackoverflow.com/questions/21516056/is-there-any-way-to-force-gridlayout-to-leave-empty-cells"
+         }, {
+            "date_added": "13323787546640436",
+            "date_last_used": "0",
+            "guid": "92ee3692-28b5-40ff-8cb9-0a557fb96a11",
+            "id": "35",
+            "name": "Create UML diagrams online in seconds, no special tools needed.",
+            "type": "url",
+            "url": "https://yuml.me/diagram/scruffy/class/draw"
+         }, {
+            "date_added": "13324161698199851",
+            "date_last_used": "0",
+            "guid": "c9ac6651-2e57-4b3b-92c3-d88e338eaeed",
+            "id": "36",
+            "name": "iLovePDF | PDF severler için online araçlar.",
+            "type": "url",
+            "url": "https://www.ilovepdf.com/tr"
+         }, {
+            "date_added": "13324241218480471",
+            "date_last_used": "0",
+            "guid": "110e946a-69bf-44ed-afdd-a6df691db245",
+            "id": "37",
+            "name": "java sql",
+            "type": "url",
+            "url": "https://bilgisayarkavramlari.com/2009/07/09/java-ile-veritabani-baglantisi/"
+         }, {
+            "date_added": "13324571753019664",
+            "date_last_used": "0",
+            "guid": "ae9cad15-fb17-46cf-89c0-fa3226792ec2",
+            "id": "38",
+            "name": "Arduino kodları – 2ZS Yazılım",
+            "type": "url",
+            "url": "https://www.2zsyazilim.com/blog/arduino/arduinoda-kullanilan-kodlar/"
+         }, {
+            "date_added": "13324592522539030",
+            "date_last_used": "0",
+            "guid": "79e74ece-7737-4109-8ac1-9e34e4c674b1",
+            "id": "39",
+            "name": "Heyy Burdayız! :) Arduino, Raspberry Pi, Drone, Komponent, Motor Çeşitleri | Robocombo",
+            "type": "url",
+            "url": "https://www.robocombo.com/blog/icerik/arduino-7-segment-display-kullanimi"
+         }, {
+            "date_added": "13324592980872315",
+            "date_last_used": "0",
+            "guid": "3ceb91fd-bd00-4f3b-b925-0f46520dae37",
+            "id": "40",
+            "name": "Arduino ile LDR Işık Sensörü Kullanımı - Arduino Projeleri | Robocombo",
+            "type": "url",
+            "url": "https://www.robocombo.com/blog/icerik/arduino-ile-ldr-isik-sensoru-kullanimi"
+         }, {
+            "date_added": "13324935471172711",
+            "date_last_used": "0",
+            "guid": "69efec65-813a-4a13-862a-70f6b2077870",
+            "id": "41",
+            "name": "ARDUINO-OLED-MENU-DESIGN/CODES(KODLAR) at master · ArduinoHocam/ARDUINO-OLED-MENU-DESIGN · GitHub",
+            "type": "url",
+            "url": "https://github.com/ArduinoHocam/ARDUINO-OLED-MENU-DESIGN/blob/master/CODES(KODLAR)"
+         }, {
+            "date_added": "13325105875769916",
+            "date_last_used": "0",
+            "guid": "e55b7e75-3cc0-4eef-a5ad-6398be6a57d8",
+            "id": "42",
+            "name": "OLED_I2C - Rinky-Dink Electronics",
+            "type": "url",
+            "url": "http://www.rinkydinkelectronics.com/library.php?id=79"
+         }, {
+            "date_added": "13325709051881744",
+            "date_last_used": "0",
+            "guid": "93095f24-3c5d-4b58-84d5-b653e193373f",
+            "id": "43",
+            "name": "In-Depth: Interface OLED Graphic Display Module with Arduino",
+            "type": "url",
+            "url": "https://lastminuteengineers.com/oled-display-arduino-tutorial/"
+         }, {
+            "date_added": "13325884650815211",
+            "date_last_used": "0",
+            "guid": "bb801f9d-147b-47b7-8b22-225fec724bef",
+            "id": "44",
+            "name": "Arduino Oled Ekran Kullanımı | SSD1306 Detaylı Tüm Fonksiyonlar",
+            "type": "url",
+            "url": "https://www.devrelerim.com/2022/11/arduino-oled-ekran-kullanimi-ssd1306.html"
+         }, {
+            "date_added": "13326318429079101",
+            "date_last_used": "0",
+            "guid": "5a8641e1-9677-4551-85a5-ec018fc59459",
+            "id": "45",
+            "name": "2 Sınıf - Google Drive",
+            "type": "url",
+            "url": "https://drive.google.com/drive/folders/1Mrx_xlarIfzBt1F7H8b2OZ-ArvwXRQ26"
+         }, {
+            "date_added": "13326587179018096",
+            "date_last_used": "0",
+            "guid": "05d0d0b5-ba48-45da-a732-1cb95e4b3b5c",
+            "id": "46",
+            "name": "KOCAELİ ÜNİVERSİTESİ - Google Drive",
+            "type": "url",
+            "url": "https://drive.google.com/drive/folders/1x_4fJW1srwrotax_ac3mGYZ6Y7s_06jT"
+         }, {
+            "date_added": "13326983859291767",
+            "date_last_used": "0",
+            "guid": "2f2c558e-8f25-45d6-aca8-b96c24c0b489",
+            "id": "47",
+            "name": "Bernoulli dağılımı - Vikipedi",
+            "type": "url",
+            "url": "https://tr.wikipedia.org/wiki/Bernoulli_da%C4%9F%C4%B1l%C4%B1m%C4%B1"
+         }, {
+            "date_added": "13327238643385880",
+            "date_last_used": "0",
+            "guid": "e7416e03-3068-4679-a572-fc866dc01340",
+            "id": "48",
+            "name": "B+ Tree Visualization",
+            "type": "url",
+            "url": "https://www.cs.usfca.edu/~galles/visualization/BPlusTree.html"
+         }, {
+            "date_added": "13327943572269140",
+            "date_last_used": "0",
+            "guid": "98d38651-bbcb-4123-831f-a91fb4a338b3",
+            "id": "49",
+            "name": "mssql",
+            "type": "url",
+            "url": "https://www.yazilimkodlama.com/java/java-mysql-veritabani-baglantisi-select-insert-update-delete/"
+         }, {
+            "date_added": "13328136494827601",
+            "date_last_used": "0",
+            "guid": "4fe2ccb3-60df-4c3f-9b37-ce9acb199cc8",
+            "id": "50",
+            "name": "sql sunucusu - java.sql.SQLException: jdbc:microsoft:sqlserver için uygun sürücü bulunamadı - Yığın Taşması",
+            "type": "url",
+            "url": "https://stackoverflow.com/questions/5616898/java-sql-sqlexception-no-suitable-driver-found-for-jdbcmicrosoftsqlserver"
+         }, {
+            "date_added": "13329052175658243",
+            "date_last_used": "0",
+            "guid": "24b9020e-f7d8-424c-863b-4367a1f3cbf8",
+            "id": "51",
+            "name": "Untitled Workspace - Creately",
+            "type": "url",
+            "url": "https://app.creately.com/d/o1UykD9RV9B/edit"
+         }, {
+            "date_added": "13330264938890025",
+            "date_last_used": "0",
+            "guid": "f932b2b0-0378-446c-a22a-31bfba85d051",
+            "id": "52",
+            "name": "Unpacking Steam'de",
+            "type": "url",
+            "url": "https://store.steampowered.com/app/1135690/Unpacking/"
+         }, {
+            "date_added": "13330382955269544",
+            "date_last_used": "0",
+            "guid": "ab07e2d1-15f9-4eee-92b1-cbd21694133d",
+            "id": "53",
+            "name": "Bard",
+            "type": "url",
+            "url": "https://bard.google.com/"
+         }, {
+            "date_added": "13330611634606932",
+            "date_last_used": "0",
+            "guid": "bd7a8d19-093a-489c-a595-3848a7c8b9f1",
+            "id": "54",
+            "name": "SQL’de Transaction ve ACID kavramı Nedir ? | by Furkan Alaybeg | Medium",
+            "type": "url",
+            "url": "https://furkanalaybeg.medium.com/sqlde-transaction-ve-acid-kavram%C4%B1-nedir-4c29e200c16f"
+         }, {
+            "date_added": "13334696164137153",
+            "date_last_used": "0",
+            "guid": "0ab91906-f473-4bd2-8f13-10f053c146c5",
+            "id": "55",
+            "name": "Derinlemesine Java 4 : Web Programlama | Udemy",
+            "type": "url",
+            "url": "https://www.udemy.com/course/java-web-programlama/"
+         }, {
+            "date_added": "13334697602320736",
+            "date_last_used": "0",
+            "guid": "7bea4a88-bd52-4841-a120-a779df603ebd",
+            "id": "56",
+            "name": "C# Programlama Dili : Temel, Orta, İleri Seviye | Udemy",
+            "type": "url",
+            "url": "https://www.udemy.com/course/csharp-programlama-dili/"
+         }, {
+            "date_added": "13334697950409008",
+            "date_last_used": "0",
+            "guid": "95505821-f68e-4c20-8472-21e097fbe012",
+            "id": "57",
+            "name": "Android Mobil Uygulama Geliştirme Eğitimi | Java | 2023 | Udemy",
+            "type": "url",
+            "url": "https://www.udemy.com/course/android-mobil-uygulama-gelistirme-egitimi-java/"
+         }, {
+            "date_added": "13335470838371279",
+            "date_last_used": "0",
+            "guid": "98326f2b-05c2-44fc-a7f4-75b2b6327092",
+            "id": "58",
+            "name": "Cheat Sheet",
+            "type": "url",
+            "url": "https://docs.emmet.io/cheat-sheet/"
+         }, {
+            "date_added": "13335709351906025",
+            "date_last_used": "0",
+            "guid": "862a3ef3-e153-432f-82d9-03ac46a8dba5",
+            "id": "59",
+            "name": "Font Awesome",
+            "type": "url",
+            "url": "https://fontawesome.com/"
+         }, {
+            "date_added": "13335714886646095",
+            "date_last_used": "0",
+            "guid": "d7718811-77c2-4e40-967b-198b30b62436",
+            "id": "60",
+            "name": "Bootstrap · The most popular HTML, CSS, and JS library in the world.",
+            "type": "url",
+            "url": "https://getbootstrap.com/"
+         }, {
+            "date_added": "13339341049876948",
+            "date_last_used": "0",
+            "guid": "e1c6b961-72a1-4082-aee6-8a3bae6bdaec",
+            "id": "61",
+            "name": "Nimbus Look and Feel (The Java™ Tutorials > Creating a GUI With Swing > Modifying the Look and Feel)",
+            "type": "url",
+            "url": "https://docs.oracle.com/javase/tutorial/uiswing/lookandfeel/nimbus.html"
+         }, {
+            "date_added": "13343057232540661",
+            "date_last_used": "0",
+            "guid": "6f075e85-7c39-46ae-9904-217ee63a2911",
+            "id": "62",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "emu8086 documentation",
+            "type": "url",
+            "url": "file:///C:/emu8086/documentation/start.html"
+         }, {
+            "date_added": "13359285124662896",
+            "date_last_used": "0",
+            "guid": "9d202fd1-fcb5-45a2-b637-11b0172e3824",
+            "id": "63",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Motivation Buttons Report",
+            "type": "url",
+            "url": "https://panel.motivationbuttons.com/guest/GuestReport?param=0056c6fb-6027-4c5c-d58e-08dc678dd319"
+         }, {
+            "date_added": "13359493924711750",
+            "date_last_used": "0",
+            "guid": "95020960-3c6c-4998-94cf-843d6818e094",
+            "id": "64",
+            "name": "Sunu.pptx - Microsoft PowerPoint Online",
+            "type": "url",
+            "url": "https://onedrive.live.com/edit?id=55AD7A777A9AC4F0!s8061bac92db449b3a68ddb8c8a11af37&resid=55AD7A777A9AC4F0!s8061bac92db449b3a68ddb8c8a11af37&cid=55ad7a777a9ac4f0&ithint=file%2Cpptx&nav=eyJzSWQiOjI1NiwiY0lkIjo1OTczNDU2NjV9&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3AvYy81NWFkN2E3NzdhOWFjNGYwL0VjbTZZWUMwTGJOSnBvM2JqSW9ScnpjQkNoMkM2M3MzVDlVWnBadkt3VFRhYlE_ZT1OYkJXVzYmbmF2PWV5SnpTV1FpT2pJMU5pd2lZMGxrSWpvMU9UY3pORFUyTmpWOQ&migratedtospo=true&wdo=2"
+         }, {
+            "date_added": "13360365982853162",
+            "date_last_used": "0",
+            "guid": "e3537f8f-4824-4d09-8470-4708ec1a3b76",
+            "id": "65",
+            "name": "VİDEOLAR - Google Drive",
+            "type": "url",
+            "url": "https://drive.google.com/drive/folders/1Iu_VwYlkD0a-gk_k4adeJnyCEr27kHWR"
+         }, {
+            "date_added": "13360365990856741",
+            "date_last_used": "0",
+            "guid": "e8df89da-cd6e-4071-a9fc-88101eb333a9",
+            "id": "66",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "GALA 21-22 - Google Drive",
+            "type": "url",
+            "url": "https://drive.google.com/drive/folders/1sgncieb9RqE1o0lnk6z6S79ruMALuyDI"
+         }, {
+            "date_added": "13360365994373309",
+            "date_last_used": "0",
+            "guid": "a37a6e77-03ab-484c-bb3e-022cac7d04a1",
+            "id": "67",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Gala 22-23 - Google Drive",
+            "type": "url",
+            "url": "https://drive.google.com/drive/folders/1WOaYaQGYQHU9mMtHCeb6yLOxvcJmsLmj"
+         }, {
+            "date_added": "13360783281617091",
+            "date_last_used": "13361384131724884",
+            "guid": "79c64663-33ca-4941-bbd6-32da83394104",
+            "id": "68",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "algoritma - Google Drive",
+            "type": "url",
+            "url": "https://drive.google.com/drive/folders/1gSCWzA3yScC53rhg2NotvEWUvp-X6j43"
+         }, {
+            "date_added": "13366638012321486",
+            "date_last_used": "0",
+            "guid": "fc594659-e8e7-4124-9e72-aa1dcda39bdf",
+            "id": "69",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Siemens'te Kariyer | Sekiz kat",
+            "type": "url",
+            "url": "https://jobs.siemens.com/careerhub/profile-review?logout=false&pids=&displayPersona=own"
+         }, {
+            "date_added": "13366796974087234",
+            "date_last_used": "0",
+            "guid": "4eb3452e-b06c-4063-b271-b85bfc9cf1b7",
+            "id": "70",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Klasör - Google Drive",
+            "type": "url",
+            "url": "https://drive.google.com/drive/folders/1J04jG79wSv7oq7VAjmsLYi6DwiMTz1gZ"
+         }, {
+            "date_added": "13368632242995131",
+            "date_last_used": "0",
+            "guid": "2df4cac5-1a3a-4d33-a9ea-5bfc468e4a54",
+            "id": "71",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "CALCULATE function (DAX) - DAX | Microsoft Learn",
+            "type": "url",
+            "url": "https://learn.microsoft.com/en-us/dax/calculate-function-dax"
+         }, {
+            "date_added": "13371911674407689",
+            "date_last_used": "0",
+            "guid": "4c007bb7-d268-44aa-9ff4-c69eb8a07905",
+            "id": "72",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "INFJ Kişilik Tipi - Kariyer Yeniden Yükleme",
+            "type": "url",
+            "url": "https://www.careerreload.com/infj-personality-type/"
+         }, {
+            "date_added": "13372278903653420",
+            "date_last_used": "0",
+            "guid": "168c1821-2cfc-4a51-a38e-d35194ac02be",
+            "id": "73",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "AIDCARE",
+            "type": "url",
+            "url": "https://kocaeliuzem.sharepoint.com/sites/AIDCARE/Lists/lerleme%20izleyicisi%20listesi/AllItems.aspx"
+         }, {
+            "date_added": "13372278907581758",
+            "date_last_used": "0",
+            "guid": "4717303c-ecb2-44af-b133-85e7e3a75c03",
+            "id": "74",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "AIDCARE Not Defteri",
+            "type": "url",
+            "url": "https://kocaeliuzem.sharepoint.com/sites/AIDCARE/_layouts/15/Doc.aspx?sourcedoc={b772bf0b-ea85-4dfc-80fb-e5749d768818}&action=edit&wd=target%28Ads%C4%B1z%20B%C3%B6l%C3%BCm.one%7C13a7c8cc-6ada-4dc3-973f-cdb7df8526fd%2FAds%C4%B1z%20Sayfa%7Ca14dac32-6ad4-4c1a-99e0-ce24fb283c15%2F%29&wdorigin=NavigationUrl"
+         }, {
+            "date_added": "13374238883482339",
+            "date_last_used": "0",
+            "guid": "fb64219e-a562-4ee3-98c6-5f302de1443b",
+            "id": "75",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Posta - Medine Uzun - Outlook",
+            "type": "url",
+            "url": "https://outlook.office.com/mail/inbox/id/AAQkADRiZmQ2YzMzLTdmMWMtNGNhZi1hNjc4LTJhMjhjYjgzZDU2OQAQAH9oFbkVgvhBrShBymvlZOs%3D"
+         }, {
+            "date_added": "13375540139618515",
+            "date_last_used": "13375570443287290",
+            "guid": "a3e8715e-1e87-4024-babd-fd3441c3a3d2",
+            "id": "76",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Vector icons - SVG, PSD, PNG, EPS & Icon Font - Thousands of free icons",
+            "type": "url",
+            "url": "https://www.flaticon.com/icons"
+         } ],
+         "date_added": "13419012910905357",
+         "date_last_used": "0",
+         "date_modified": "13375540139618515",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Yer işaretleri çubuğu",
+         "type": "folder"
+      },
+      "other": {
+         "children": [ {
+            "date_added": "13341233690109450",
+            "date_last_used": "0",
+            "guid": "1ef30f00-09ef-4a1a-b3b9-5c25531c632a",
+            "id": "7",
+            "name": "sadikturan (Sadık Turan) · GitHub",
+            "type": "url",
+            "url": "https://github.com/sadikturan"
+         }, {
+            "date_added": "13341749943007356",
+            "date_last_used": "0",
+            "guid": "f6a79e64-a96f-44f5-90de-1e0d4ee93134",
+            "id": "8",
+            "name": "yapbenzet.kocaeli.edu.tr",
+            "type": "url",
+            "url": "http://yapbenzet.kocaeli.edu.tr/wp-content/uploads/MATLAB.docx"
+         }, {
+            "date_added": "13341749966004258",
+            "date_last_used": "0",
+            "guid": "0a7376e4-4695-4d63-9add-538af8018773",
+            "id": "9",
+            "name": "Robotlar için Matematik Temelleri – Yapay Zeka ve Benzetim Sistemleri Arge Lab",
+            "type": "url",
+            "url": "https://yapbenzet.org.tr/robotlar-icin-matematik-temelleri-2/"
+         } ],
+         "date_added": "13419012910905357",
+         "date_last_used": "0",
+         "date_modified": "13341749966004258",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Diğer yer işaretleri",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13419012910905357",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobil yer işaretleri",
+         "type": "folder"
+      }
+   },
+   "version": 1
+}
